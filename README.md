@@ -1,10 +1,10 @@
 # MADINAH BEAUTY WEBSITE
 
-A modern, elegant, and fully responsive beauty salon website designed for MADINA BEAUTY. The website provides a premium online presence for beauty services, skincare treatments, hair styling, wellness therapies, and customer engagement.
+A modern, elegant, and fully responsive beauty salon website designed for MADINAH BEAUTY. The website provides a premium online presence for beauty services, skincare treatments, hair styling, wellness therapies, and customer engagement.
 
 ## 🌟 Overview
 
-MADINA BEAUTY WEBSITE is a professional beauty salon platform that showcases salon services, beauty experts, customer testimonials, promotional offers, and appointment booking options. The design focuses on a luxurious user experience with modern aesthetics and responsive layouts for all devices.
+MADINAH BEAUTY WEBSITE is a professional beauty salon platform that showcases salon services, beauty experts, customer testimonials, promotional offers, and appointment booking options. The design focuses on a luxurious user experience with modern aesthetics and responsive layouts for all devices.
 
 ## ✨ Features
 
