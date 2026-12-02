@@ -1,0 +1,702 @@
+
+/* =====================================
+   IMPROVED RESPONSIVE DESIGN
+===================================== */
+
+/* GENERAL RESPONSIVE FIXES */
+
+img {
+    max-width: 100%;
+}
+
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.service-container {
+    width: min(100% - 40px, 1250px);
+}
+
+.hero-text,
+.hero-button {
+    right: 0;
+}
+
+.hero-image img {
+    max-width: 100%;
+    padding: 0;
+}
+
+
+/* =====================================
+   LAPTOP & SMALL DESKTOP
+===================================== */
+
+@media (max-width: 1200px) {
+
+    .header-section {
+        padding: 0 20px;
+    }
+
+    .Logo img {
+        width: 200px;
+        padding-left: 0;
+        margin-right: 10px;
+    }
+
+    .Nav-Bar ul {
+        gap: 10px;
+    }
+
+    .Nav-Bar ul li a {
+        font-size: 15px;
+        margin-right: 5px;
+    }
+
+    .button-section {
+        margin-right: 0;
+        width: auto;
+    }
+
+    .book-btn {
+        font-size: 14px;
+    }
+
+    .Hero-Section {
+        gap: 20px;
+        padding: 30px;
+        height: auto;
+        min-height: 450px;
+    }
+
+    .hero-image {
+        width: 50%;
+    }
+
+    .hero-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    .hero-content {
+        width: 50%;
+    }
+
+    .hero-text h2 {
+        font-size: clamp(28px, 3.5vw, 40px);
+    }
+
+    .service-container {
+        gap: 15px;
+    }
+
+    .columns-service-part {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .Our-Professtional-Section {
+        padding: 0 20px;
+        gap: 20px;
+    }
+
+    .left-side {
+        width: 45%;
+        flex-shrink: 1;
+    }
+
+    .our-image- {
+        width: 100%;
+    }
+
+    .container-boxes {
+        flex-wrap: wrap;
+        padding-top: 40px;
+    }
+
+    .image-box {
+        width: calc(50% - 15px);
+    }
+
+    .contact-form {
+        margin-left: 0;
+    }
+}
+
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 992px) {
+
+    /* ABOUT */
+
+    .about-us-section {
+        padding: 40px 20px;
+    }
+
+    .about-us-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .about-us-image,
+    .about-us-text {
+        width: 100%;
+    }
+
+    /* SERVICES */
+
+    .service-container {
+        width: 100%;
+        padding: 0 20px;
+        flex-direction: column;
+    }
+
+    .abave-picture-part-side {
+        width: 180px;
+        margin: auto;
+    }
+
+    .services-content {
+        width: 100%;
+    }
+
+    .columns-service-part {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* PROFESSIONAL SECTION */
+
+    .Professional-Section .container {
+        flex-direction: column;
+    }
+
+    .Professional-Section-L,
+    .Professional-Section-R {
+        width: 100%;
+    }
+
+    /* OUR PROFESSIONALS */
+
+    .Our-Professtional-Section {
+        width: 100%;
+        max-width: 100%;
+        flex-direction: column;
+        padding: 0 20px;
+    }
+
+    .left-side {
+        width: 100%;
+    }
+
+    .our-image- {
+        width: 100%;
+        height: 400px;
+    }
+
+    .our-image- img {
+        height: 100%;
+    }
+
+    .container-boxes {
+        width: 100%;
+        justify-content: center;
+        padding-top: 20px;
+    }
+
+    .image-box {
+        width: calc(25% - 17px);
+    }
+
+    /* TESTIMONIALS */
+
+    .box-1-testimonials-test {
+        left: 0;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .box-1-testimonials,
+    .box-2-testimonials {
+        max-width: none;
+        left: 0;
+        width: 50%;
+    }
+
+    .test-div {
+        gap: 15px;
+    }
+
+    /* CONTACT */
+
+    .container-section {
+        flex-direction: column;
+        gap: 20px;
+        padding: 40px 20px;
+    }
+
+    .left-side-contact {
+        width: 100%;
+        padding: 0;
+    }
+
+    .whole-text-con {
+        width: 100%;
+        height: auto;
+    }
+
+    .contact-form-section {
+        padding: 20px;
+    }
+
+    .contact-form {
+        width: 100%;
+        max-width: 570px;
+        margin: 0;
+    }
+
+    /* FOOTER */
+
+    .footer-section {
+        height: auto;
+    }
+
+    .footer-container-section {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 30px;
+        gap: 30px;
+    }
+
+    .part-1 img,
+    .part-1 .footer-text {
+        margin-left: 0;
+    }
+
+    .footer-h2-title {
+        margin-top: 20px;
+    }
+
+    .end-part-black {
+        height: auto;
+        min-height: 68px;
+    }
+
+}
+
+
+/* =====================================
+   SMALL TABLET & MOBILE
+===================================== */
+
+@media (max-width: 768px) {
+
+    /* HEADER */
+
+    .top-bar {
+        display: none;
+    }
+
+    .header-section {
+        height: auto;
+        flex-direction: column;
+        padding: 20px 15px;
+        gap: 20px;
+    }
+
+    .Logo img {
+        width: 200px;
+        height: auto;
+        padding: 0;
+        margin: 0;
+    }
+
+    .Nav-Bar {
+        width: 100%;
+    }
+
+    .Nav-Bar ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .Nav-Bar ul li a {
+        font-size: 14px;
+    }
+
+    .button-section {
+        margin: 0;
+        width: auto;
+        height: auto;
+    }
+
+    /* HERO */
+
+    .Hero-Section {
+        flex-direction: column;
+        height: auto;
+        padding: 40px 20px;
+        gap: 30px;
+    }
+
+    .hero-image,
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-image img {
+        width: 100%;
+        height: auto;
+        padding: 0;
+    }
+
+    .hero-text {
+        right: 0;
+        text-align: center;
+    }
+
+    .hero-text h2 {
+        font-size: 35px;
+    }
+
+    .hero-button {
+        right: 0;
+        margin: auto;
+    }
+
+    /* ABOUT */
+
+    .about-us-section {
+        padding: 40px 20px;
+    }
+
+    .about-us-four-container {
+        grid-template-columns: 1fr;
+    }
+
+    .h3-text {
+        font-size: 32px;
+    }
+
+    /* SERVICES */
+
+    .columns-service-part {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .service-card {
+        height: auto;
+        min-height: 300px;
+    }
+
+    /* PROFESSIONAL */
+
+    .Professional-Image-1 img,
+    .Professional-Image-2 img {
+        height: 320px;
+    }
+
+    .text-1,
+    .text-2 {
+        left: 25px;
+        bottom: 25px;
+        max-width: 80%;
+    }
+
+    .text-1 h2,
+    .text-2 h2 {
+        font-size: 30px;
+    }
+
+    /* NEWSLETTER */
+
+    .newsletter-section {
+        height: auto;
+        min-height: 300px;
+    }
+
+    .form-image img {
+        height: 300px;
+        object-fit: cover;
+    }
+
+    .newsletter-content {
+        width: 90%;
+    }
+
+    .h22-text {
+        font-size: 32px;
+    }
+
+    .p1-text {
+        font-size: 15px;
+    }
+
+    .subscribe-form {
+        width: 100%;
+    }
+
+    .subscribe-form input {
+        min-width: 0;
+    }
+
+    .subscribe-form button {
+        font-size: 17px;
+    }
+
+    /* OUR PROFESSIONALS */
+
+    .container-boxes {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .image-box {
+        width: calc(50% - 10px);
+    }
+
+    /* TESTIMONIALS */
+
+    .testimonials-section {
+        height: auto;
+        padding-bottom: 40px;
+    }
+
+    .box-1-testimonials-test {
+        flex-direction: column;
+        position: static;
+        padding: 20px;
+    }
+
+    .box-1-testimonials,
+    .box-2-testimonials {
+        width: 100%;
+        min-height: 180px;
+    }
+
+    .test-content {
+        padding-top: 40px;
+    }
+
+    /* CONTACT */
+
+    .container-section {
+        min-height: auto;
+    }
+
+    .contact-form-section {
+        padding: 20px 0;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .form-row input {
+        width: 100%;
+    }
+
+    /* FOOTER */
+
+    .footer-container-section {
+        grid-template-columns: 1fr 1fr;
+        text-align: center;
+    }
+
+    .content-endbox {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: auto;
+        min-height: 100px;
+        gap: 10px;
+        padding: 15px;
+    }
+
+    .copyright-text,
+    .checkout-text,
+    .developed-text {
+        position: static;
+        transform: none;
+        text-align: center;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 576px) {
+
+    .Nav-Bar ul {
+        gap: 10px;
+    }
+
+    .Nav-Bar ul li a {
+        font-size: 12px;
+    }
+
+    /* HERO */
+
+    .hero-text h2 {
+        font-size: 28px;
+    }
+
+    .hero-text p {
+        font-size: 14px;
+    }
+
+    /* ABOUT */
+
+    .h2-text {
+        font-size: 22px;
+    }
+
+    .h3-text,
+    .service-text-h3,
+    .title-text-con {
+        font-size: 27px;
+    }
+
+    .p-text {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    /* SERVICES */
+
+    .columns-service-part {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .service-card {
+        width: 100%;
+    }
+
+    /* PROFESSIONAL */
+
+    .Professional-Image-1 img,
+    .Professional-Image-2 img {
+        height: 260px;
+    }
+
+    .text-1,
+    .text-2 {
+        left: 15px;
+        bottom: 15px;
+    }
+
+    .text-1 h2,
+    .text-2 h2 {
+        font-size: 24px;
+    }
+
+    /* NEWSLETTER */
+
+    .newsletter-content {
+        width: 90%;
+    }
+
+    .h22-text {
+        font-size: 26px;
+    }
+
+    .p1-text {
+        font-size: 13px;
+        margin-bottom: 20px;
+    }
+
+    .subscribe-form {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .subscribe-form input {
+        width: 100%;
+        height: 48px;
+        border-radius: 6px;
+        margin: 0;
+    }
+
+    .subscribe-form button {
+        width: 100%;
+        height: 48px;
+        border-radius: 6px;
+    }
+
+    /* OUR PROFESSIONALS */
+
+    .our-image- {
+        height: 300px;
+    }
+
+    .our-content {
+        width: 85%;
+        left: 50%;
+    }
+
+    .textt-span {
+        font-size: 30px;
+    }
+
+    .image-box {
+        width: calc(50% - 10px);
+    }
+
+    /* TESTIMONIALS */
+
+    .title-testimonials {
+        font-size: 26px;
+    }
+
+    .box-1-testimonials,
+    .box-2-testimonials {
+        padding: 20px;
+    }
+
+    .testimonial-content {
+        margin-left: 15px;
+    }
+
+    .testimonial-text {
+        font-size: 13px;
+    }
+
+    /* CONTACT */
+
+    .ques-text {
+        font-size: 17px;
+    }
+
+    .title-text-con {
+        font-size: 27px;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+
+    .form-title {
+        font-size: 25px;
+    }
+
+    /* FOOTER */
+
+    .footer-container-section {
+        grid-template-columns: 1fr;
+        padding: 30px 20px;
+        gap: 15px;
+    }
+
+    .footer-h2-title {
+        margin-top: 15px;
+    }
+
+}
